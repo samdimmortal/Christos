@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="sv" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Norbyvägen 13B — Rum att hyra i Uppsala</title>
+  <meta name="description" content="7 privata rum att hyra på Norbyvägen 13B i Uppsala, intill Stadsskogen. Varje rum har eget kök, badrum och toalett.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="inline-flex items-center gap-gutter-sm text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          <span class="font-headline text-title-lg text-light-on-surface">Norbyvägen 13B</span>
+        </a>
+
+        <nav aria-label="Huvudnavigering" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#apartments" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Rum (7)</a>
+          <a href="#gallery" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Gemensamma utrymmen</a>
+          <a href="#localities" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Område &amp; karta</a>
+          <a href="#terms" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Villkor &amp; regler</a>
+          <a href="#contact" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Kontakt</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#contact" class="hidden sm:inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span>Intresseanmälan</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Öppna navigeringsmeny" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md">
+        <nav class="flex flex-col gap-gutter-sm">
+          <a href="#apartments" class="py-1.5 text-label-lg text-light-on-surface">Rum (7)</a>
+          <a href="#gallery" class="py-1.5 text-label-lg text-light-on-surface">Gemensamma utrymmen</a>
+          <a href="#localities" class="py-1.5 text-label-lg text-light-on-surface">Område &amp; karta</a>
+          <a href="#terms" class="py-1.5 text-label-lg text-light-on-surface">Villkor &amp; regler</a>
+          <a href="#contact" class="py-1.5 text-label-lg text-light-on-surface">Kontakt</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero & Room Filter -->
+      <section class="max-w-6xl mx-auto px-gutter-lg pt-section pb-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-md">
+          <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            Norbyvägen 13B, Uppsala
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            Ett bostadshus med 7 privata rum att hyra intill Stadsskogen. Varje rum har eget kök, badrum och toalett – samt delad trädgård, tvättstuga, källsortering, cykelställ och parkering. Hyra lämnas vid förfrågan (med reservation för ändring).
+          </p>
+        </div>
+
+        <!-- Floor / Room Filter Chips -->
+        <div class="mt-gutter-lg flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filtrera rum efter våningsplan">
+          <button type="button" data-locality-filter="all" aria-pressed="true" class="locality-chip inline-flex items-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-1.5 text-label-md font-body transition-colors duration-state-change ease-state-change">
+            <span>Alla 7 rum</span>
+          </button>
+          <button type="button" data-locality-filter="Ground floor" aria-pressed="false" class="locality-chip inline-flex items-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-1.5 text-label-md font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span>Bottenvåning (3)</span>
+          </button>
+          <button type="button" data-locality-filter="Basement" aria-pressed="false" class="locality-chip inline-flex items-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-1.5 text-label-md font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span>Källare (2)</span>
+          </button>
+          <button type="button" data-locality-filter="Garage" aria-pressed="false" class="locality-chip inline-flex items-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-1.5 text-label-md font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span>Garage (1)</span>
+          </button>
+          <button type="button" data-locality-filter="Attic" aria-pressed="false" class="locality-chip inline-flex items-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-1.5 text-label-md font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span>Vind (1)</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 7 Rooms Grid -->
+      <section id="apartments" class="max-w-6xl mx-auto px-gutter-lg pb-section">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+          <!-- Room 1 -->
+          <article data-apartment-card data-locality="Ground floor" data-apartment-name="Rum 1 · Bottenvåning (16 m²)" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-body text-label-lg text-light-on-surface">Rum 1 · Bottenvåning · 16 m²</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant">Hyra vid förfrågan</p>
+              </header>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div data-room-gallery class="flex flex-col gap-2">
+                  <div class="relative">
+                    <img data-gallery-main src="assets/images/rum-1.jpg" alt="Ljust rum på bottenvåningen på Norbyvägen 13B med ekgolv och utsikt mot trädgården" class="w-full h-52 object-cover rounded-md">
+                    <button type="button" data-gallery-prev aria-label="Föregående bild för Rum 1" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                    </button>
+                    <button type="button" data-gallery-next aria-label="Nästa bild för Rum 1" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                    </button>
+                    <div class="absolute bottom-2 right-2 rounded-full bg-light-surface-container-lowest/95 text-light-on-surface border border-light-outline-variant px-2.5 py-0.5 text-label-md font-body">
+                      <span data-gallery-label>Rum</span> · <span data-gallery-count>1/6</span>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-6 gap-1.5" role="group" aria-label="Bildgalleri för Rum 1">
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-1.jpg" data-label="Rum" aria-current="true" class="rounded-sm overflow-hidden ring-2 ring-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-1.jpg" alt="Ljust rum på bottenvåningen på Norbyvägen 13B med ekgolv och utsikt mot trädgården" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-1.jpg" data-label="Vardagsrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-1.jpg" alt="Privat vardagsrumsdel" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/kok.jpg" data-label="Kök" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/kok.jpg" alt="Eget kök" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/badrum.jpg" data-label="Badrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/badrum.jpg" alt="Eget badrum med dusch" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/toalett.jpg" data-label="Toalett" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/toalett.jpg" alt="Egen toalett (WC)" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/bord-stolar.jpg" data-label="Bord &amp; stolar" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/bord-stolar.jpg" alt="Bord och stolar" class="w-full h-10 object-cover">
+                    </button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-body text-title-lg text-light-on-surface">Södervänt rum mot trädgården</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Lugnt rum på bottenvåningen med utsikt mot den gemensamma trädgården, ekparkett samt eget kök, badrum och toalett.
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">bolt</span>
+                    <span>El &amp; värme ingår</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">yard</span>
+                    <span>Utsikt mot trädgård</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs flex items-center justify-between gap-gutter-md">
+              <button type="button" data-details-btn data-details-target="details-room-1" class="inline-flex items-center justify-center rounded-full bg-transparent text-light-on-surface px-gutter-md py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span>Fakta</span>
+              </button>
+              <button type="button" data-book-btn class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span>Gör förfrågan</span>
+              </button>
+            </footer>
+            <div id="details-room-1" hidden class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant bg-light-surface-container-low">
+              <dl class="grid grid-cols-2 gap-gutter-sm text-body-md">
+                <div><dt class="text-label-md text-light-on-surface-variant">Våningsplan</dt><dd class="text-light-on-surface">Bottenvåning</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Privat utrustning</dt><dd class="text-light-on-surface">Kök, badrum, WC</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Prissättning</dt><dd class="text-light-on-surface">Kan ändras</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Boendeform</dt><dd class="text-light-on-surface">1 person per rum</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Room 2 -->
+          <article data-apartment-card data-locality="Ground floor" data-apartment-name="Rum 2 · Bottenvåning (14 m²)" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-body text-label-lg text-light-on-surface">Rum 2 · Bottenvåning · 14 m²</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant">Hyra vid förfrågan</p>
+              </header>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div data-room-gallery class="flex flex-col gap-2">
+                  <div class="relative">
+                    <img data-gallery-main src="assets/images/rum-2.jpg" alt="Ombonat möblerat rum på Norbyvägen 13B med högt fönster" class="w-full h-52 object-cover rounded-md">
+                    <button type="button" data-gallery-prev aria-label="Föregående bild för Rum 2" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                    </button>
+                    <button type="button" data-gallery-next aria-label="Nästa bild för Rum 2" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                    </button>
+                    <div class="absolute bottom-2 right-2 rounded-full bg-light-surface-container-lowest/95 text-light-on-surface border border-light-outline-variant px-2.5 py-0.5 text-label-md font-body">
+                      <span data-gallery-label>Rum</span> · <span data-gallery-count>1/6</span>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-6 gap-1.5" role="group" aria-label="Bildgalleri för Rum 2">
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-2.jpg" data-label="Rum" aria-current="true" class="rounded-sm overflow-hidden ring-2 ring-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-2.jpg" alt="Ombonat möblerat rum på Norbyvägen 13B med högt fönster" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-1.jpg" data-label="Vardagsrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-1.jpg" alt="Privat vardagsrumsdel" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/kok.jpg" data-label="Kök" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/kok.jpg" alt="Eget kök" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/badrum.jpg" data-label="Badrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/badrum.jpg" alt="Eget badrum med dusch" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/toalett.jpg" data-label="Toalett" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/toalett.jpg" alt="Egen toalett (WC)" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/bord-stolar.jpg" data-label="Bord &amp; stolar" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/bord-stolar.jpg" alt="Bord och stolar" class="w-full h-10 object-cover">
+                    </button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-body text-title-lg text-light-on-surface">Lugnt rum mot gården</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Rogivande rum mot sidogården med eget kök, badrum, toalett, säng och skrivbord.
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">bolt</span>
+                    <span>Värme &amp; el ingår</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">local_laundry_service</span>
+                    <span>Eget bad &amp; WC</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs flex items-center justify-between gap-gutter-md">
+              <button type="button" data-details-btn data-details-target="details-room-2" class="inline-flex items-center justify-center rounded-full bg-transparent text-light-on-surface px-gutter-md py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span>Fakta</span>
+              </button>
+              <button type="button" data-book-btn class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span>Gör förfrågan</span>
+              </button>
+            </footer>
+            <div id="details-room-2" hidden class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant bg-light-surface-container-low">
+              <dl class="grid grid-cols-2 gap-gutter-sm text-body-md">
+                <div><dt class="text-label-md text-light-on-surface-variant">Våningsplan</dt><dd class="text-light-on-surface">Bottenvåning</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Privat utrustning</dt><dd class="text-light-on-surface">Kök, badrum, WC</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Prissättning</dt><dd class="text-light-on-surface">Kan ändras</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Boendeform</dt><dd class="text-light-on-surface">1 person per rum</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Room 3 -->
+          <article data-apartment-card data-locality="Ground floor" data-apartment-name="Rum 3 · Bottenvåning (15 m²)" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-body text-label-lg text-light-on-surface">Rum 3 · Bottenvåning · 15 m²</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant">Hyra vid förfrågan</p>
+              </header>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div data-room-gallery class="flex flex-col gap-2">
+                  <div class="relative">
+                    <img data-gallery-main src="assets/images/rum-3.jpg" alt="Ljust hörnrum på bottenvåningen med ekgolv och stort fönster" class="w-full h-52 object-cover rounded-md">
+                    <button type="button" data-gallery-prev aria-label="Föregående bild för Rum 3" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                    </button>
+                    <button type="button" data-gallery-next aria-label="Nästa bild för Rum 3" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                    </button>
+                    <div class="absolute bottom-2 right-2 rounded-full bg-light-surface-container-lowest/95 text-light-on-surface border border-light-outline-variant px-2.5 py-0.5 text-label-md font-body">
+                      <span data-gallery-label>Rum</span> · <span data-gallery-count>1/6</span>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-6 gap-1.5" role="group" aria-label="Bildgalleri för Rum 3">
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-3.jpg" data-label="Rum" aria-current="true" class="rounded-sm overflow-hidden ring-2 ring-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-3.jpg" alt="Ljust hörnrum på bottenvåningen med ekgolv och stort fönster" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-1.jpg" data-label="Vardagsrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-1.jpg" alt="Privat vardagsrumsdel" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/kok.jpg" data-label="Kök" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/kok.jpg" alt="Eget kök" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/badrum.jpg" data-label="Badrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/badrum.jpg" alt="Eget badrum med dusch" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/toalett.jpg" data-label="Toalett" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/toalett.jpg" alt="Egen toalett (WC)" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/bord-stolar.jpg" data-label="Bord &amp; stolar" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/bord-stolar.jpg" alt="Bord och stolar" class="w-full h-10 object-cover">
+                    </button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-body text-title-lg text-light-on-surface">Hörnrum med fint dagsljus</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Välplanerat hörnrum på bottenvåningen med naturligt dagsljus, perfekt för forskare eller student vid Uppsala universitet.
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">countertops</span>
+                    <span>Eget kök</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">bolt</span>
+                    <span>El &amp; värme ingår</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs flex items-center justify-between gap-gutter-md">
+              <button type="button" data-details-btn data-details-target="details-room-3" class="inline-flex items-center justify-center rounded-full bg-transparent text-light-on-surface px-gutter-md py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span>Fakta</span>
+              </button>
+              <button type="button" data-book-btn class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span>Gör förfrågan</span>
+              </button>
+            </footer>
+            <div id="details-room-3" hidden class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant bg-light-surface-container-low">
+              <dl class="grid grid-cols-2 gap-gutter-sm text-body-md">
+                <div><dt class="text-label-md text-light-on-surface-variant">Våningsplan</dt><dd class="text-light-on-surface">Bottenvåning</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Privat utrustning</dt><dd class="text-light-on-surface">Kök, badrum, WC</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Prissättning</dt><dd class="text-light-on-surface">Kan ändras</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Boendeform</dt><dd class="text-light-on-surface">1 person per rum</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Room 4 (Basement 1) -->
+          <article data-apartment-card data-locality="Basement" data-apartment-name="Rum 4 · Källare (15 m²)" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-body text-label-lg text-light-on-surface">Rum 4 · Källare · 15 m²</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant">Hyra vid förfrågan</p>
+              </header>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div data-room-gallery class="flex flex-col gap-2">
+                  <div class="relative">
+                    <img data-gallery-main src="assets/images/rum-4.jpg" alt="Ombonat skandinaviskt källarrum med brett dagsljusfönster" class="w-full h-52 object-cover rounded-md">
+                    <button type="button" data-gallery-prev aria-label="Föregående bild för Rum 4" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                    </button>
+                    <button type="button" data-gallery-next aria-label="Nästa bild för Rum 4" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                    </button>
+                    <div class="absolute bottom-2 right-2 rounded-full bg-light-surface-container-lowest/95 text-light-on-surface border border-light-outline-variant px-2.5 py-0.5 text-label-md font-body">
+                      <span data-gallery-label>Rum</span> · <span data-gallery-count>1/6</span>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-6 gap-1.5" role="group" aria-label="Bildgalleri för Rum 4">
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-4.jpg" data-label="Rum" aria-current="true" class="rounded-sm overflow-hidden ring-2 ring-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-4.jpg" alt="Ombonat skandinaviskt källarrum med brett dagsljusfönster" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-1.jpg" data-label="Vardagsrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-1.jpg" alt="Privat vardagsrumsdel" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/kok.jpg" data-label="Kök" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/kok.jpg" alt="Eget kök" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/badrum.jpg" data-label="Badrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/badrum.jpg" alt="Eget badrum med dusch" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/toalett.jpg" data-label="Toalett" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/toalett.jpg" alt="Egen toalett (WC)" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/bord-stolar.jpg" data-label="Bord &amp; stolar" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/bord-stolar.jpg" alt="Bord och stolar" class="w-full h-10 object-cover">
+                    </button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-body text-title-lg text-light-on-surface">Källarrum med dagsljus</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Tyst rum i källarplan med brett dagsljusfönster, varmt trägolv och sval, behaglig sovtemperatur året runt.
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">window</span>
+                    <span>Med fönster</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">bolt</span>
+                    <span>El &amp; värme ingår</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs flex items-center justify-between gap-gutter-md">
+              <button type="button" data-details-btn data-details-target="details-room-4" class="inline-flex items-center justify-center rounded-full bg-transparent text-light-on-surface px-gutter-md py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span>Fakta</span>
+              </button>
+              <button type="button" data-book-btn class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span>Gör förfrågan</span>
+              </button>
+            </footer>
+            <div id="details-room-4" hidden class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant bg-light-surface-container-low">
+              <dl class="grid grid-cols-2 gap-gutter-sm text-body-md">
+                <div><dt class="text-label-md text-light-on-surface-variant">Våningsplan</dt><dd class="text-light-on-surface">Källare (med fönster)</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Privat utrustning</dt><dd class="text-light-on-surface">Kök, badrum, WC</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Prissättning</dt><dd class="text-light-on-surface">Kan ändras</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Boendeform</dt><dd class="text-light-on-surface">1 person per rum</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Room 5 (Basement 2) -->
+          <article data-apartment-card data-locality="Basement" data-apartment-name="Rum 5 · Källare (14 m²)" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-body text-label-lg text-light-on-surface">Rum 5 · Källare · 14 m²</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant">Hyra vid förfrågan</p>
+              </header>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div data-room-gallery class="flex flex-col gap-2">
+                  <div class="relative">
+                    <img data-gallery-main src="assets/images/rum-5.jpg" alt="Rent skandinaviskt källarrum med ljust fönster" class="w-full h-52 object-cover rounded-md">
+                    <button type="button" data-gallery-prev aria-label="Föregående bild för Rum 5" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                    </button>
+                    <button type="button" data-gallery-next aria-label="Nästa bild för Rum 5" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                    </button>
+                    <div class="absolute bottom-2 right-2 rounded-full bg-light-surface-container-lowest/95 text-light-on-surface border border-light-outline-variant px-2.5 py-0.5 text-label-md font-body">
+                      <span data-gallery-label>Rum</span> · <span data-gallery-count>1/6</span>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-6 gap-1.5" role="group" aria-label="Bildgalleri för Rum 5">
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-5.jpg" data-label="Rum" aria-current="true" class="rounded-sm overflow-hidden ring-2 ring-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-5.jpg" alt="Rent skandinaviskt källarrum med ljust fönster" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-1.jpg" data-label="Vardagsrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-1.jpg" alt="Privat vardagsrumsdel" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/kok.jpg" data-label="Kök" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/kok.jpg" alt="Eget kök" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/badrum.jpg" data-label="Badrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/badrum.jpg" alt="Eget badrum med dusch" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/toalett.jpg" data-label="Toalett" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/toalett.jpg" alt="Egen toalett (WC)" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/bord-stolar.jpg" data-label="Bord &amp; stolar" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/bord-stolar.jpg" alt="Bord och stolar" class="w-full h-10 object-cover">
+                    </button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-body text-title-lg text-light-on-surface">Källarrum mot trädgården</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Ljust rum i källarplan med fönster mot trädgården, plats för säng och skrivbord samt nära till tvättstugan.
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">window</span>
+                    <span>Med fönster</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">local_laundry_service</span>
+                    <span>Nära tvättstuga</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs flex items-center justify-between gap-gutter-md">
+              <button type="button" data-details-btn data-details-target="details-room-5" class="inline-flex items-center justify-center rounded-full bg-transparent text-light-on-surface px-gutter-md py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span>Fakta</span>
+              </button>
+              <button type="button" data-book-btn class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span>Gör förfrågan</span>
+              </button>
+            </footer>
+            <div id="details-room-5" hidden class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant bg-light-surface-container-low">
+              <dl class="grid grid-cols-2 gap-gutter-sm text-body-md">
+                <div><dt class="text-label-md text-light-on-surface-variant">Våningsplan</dt><dd class="text-light-on-surface">Källare (med fönster)</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Privat utrustning</dt><dd class="text-light-on-surface">Kök, badrum, WC</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Prissättning</dt><dd class="text-light-on-surface">Kan ändras</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Boendeform</dt><dd class="text-light-on-surface">1 person per rum</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Room 6 (Garage) -->
+          <article data-apartment-card data-locality="Garage" data-apartment-name="Rum 6 · Garage (18 m²)" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-body text-label-lg text-light-on-surface">Rum 6 · Garage · 18 m²</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant">Hyra vid förfrågan</p>
+              </header>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div data-room-gallery class="flex flex-col gap-2">
+                  <div class="relative">
+                    <img data-gallery-main src="assets/images/rum-6.jpg" alt="Modernt ombyggt garagerum med stenvägg och varm belysning" class="w-full h-52 object-cover rounded-md">
+                    <button type="button" data-gallery-prev aria-label="Föregående bild för Rum 6" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                    </button>
+                    <button type="button" data-gallery-next aria-label="Nästa bild för Rum 6" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                    </button>
+                    <div class="absolute bottom-2 right-2 rounded-full bg-light-surface-container-lowest/95 text-light-on-surface border border-light-outline-variant px-2.5 py-0.5 text-label-md font-body">
+                      <span data-gallery-label>Rum</span> · <span data-gallery-count>1/6</span>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-6 gap-1.5" role="group" aria-label="Bildgalleri för Rum 6">
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-6.jpg" data-label="Rum" aria-current="true" class="rounded-sm overflow-hidden ring-2 ring-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-6.jpg" alt="Modernt ombyggt garagerum med stenvägg och varm belysning" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-1.jpg" data-label="Vardagsrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-1.jpg" alt="Privat vardagsrumsdel" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/kok.jpg" data-label="Kök" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/kok.jpg" alt="Eget kök" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/badrum.jpg" data-label="Badrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/badrum.jpg" alt="Eget badrum med dusch" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/toalett.jpg" data-label="Toalett" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/toalett.jpg" alt="Egen toalett (WC)" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/bord-stolar.jpg" data-label="Bord &amp; stolar" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/bord-stolar.jpg" alt="Bord och stolar" class="w-full h-10 object-cover">
+                    </button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-body text-title-lg text-light-on-surface">Garaget · Rum med stenkänsla</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Karaktärsfullt ombyggt garagerum med naturlig stenkänsla, texturerad fondvägg och generös golvyta.
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">texture</span>
+                    <span>Stenkänsla</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">bolt</span>
+                    <span>El &amp; värme ingår</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs flex items-center justify-between gap-gutter-md">
+              <button type="button" data-details-btn data-details-target="details-room-6" class="inline-flex items-center justify-center rounded-full bg-transparent text-light-on-surface px-gutter-md py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span>Fakta</span>
+              </button>
+              <button type="button" data-book-btn class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span>Gör förfrågan</span>
+              </button>
+            </footer>
+            <div id="details-room-6" hidden class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant bg-light-surface-container-low">
+              <dl class="grid grid-cols-2 gap-gutter-sm text-body-md">
+                <div><dt class="text-label-md text-light-on-surface-variant">Placering</dt><dd class="text-light-on-surface">Garagedel</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Material</dt><dd class="text-light-on-surface">Naturlig stenkänsla</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Prissättning</dt><dd class="text-light-on-surface">Kan ändras</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Boendeform</dt><dd class="text-light-on-surface">1 person per rum</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Room 7 (Attic) -->
+          <article data-apartment-card data-locality="Attic" data-apartment-name="Rum 7 · Vindsrum (21 m²)" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+            <div>
+              <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-body text-label-lg text-light-on-surface">Rum 7 · Vind · 21 m²</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant">Hyra vid förfrågan</p>
+              </header>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div data-room-gallery class="flex flex-col gap-2">
+                  <div class="relative">
+                    <img data-gallery-main src="assets/images/rum-7.jpg" alt="Rymligt skandinaviskt vindsrum med vitt snedtak och takfönster" class="w-full h-52 object-cover rounded-md">
+                    <button type="button" data-gallery-prev aria-label="Föregående bild för Rum 7" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                    </button>
+                    <button type="button" data-gallery-next aria-label="Nästa bild för Rum 7" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                    </button>
+                    <div class="absolute bottom-2 right-2 rounded-full bg-light-surface-container-lowest/95 text-light-on-surface border border-light-outline-variant px-2.5 py-0.5 text-label-md font-body">
+                      <span data-gallery-label>Rum</span> · <span data-gallery-count>1/6</span>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-6 gap-1.5" role="group" aria-label="Bildgalleri för Rum 7">
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-7.jpg" data-label="Rum" aria-current="true" class="rounded-sm overflow-hidden ring-2 ring-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-7.jpg" alt="Rymligt skandinaviskt vindsrum med vitt snedtak och takfönster" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/rum-1.jpg" data-label="Vardagsrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/rum-1.jpg" alt="Privat vardagsrumsdel" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/kok.jpg" data-label="Kök" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/kok.jpg" alt="Eget kök" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/badrum.jpg" data-label="Badrum" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/badrum.jpg" alt="Eget badrum med dusch" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/toalett.jpg" data-label="Toalett" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/toalett.jpg" alt="Egen toalett (WC)" class="w-full h-10 object-cover">
+                    </button>
+                    <button type="button" data-gallery-thumb data-src="assets/images/bord-stolar.jpg" data-label="Bord &amp; stolar" class="rounded-sm overflow-hidden opacity-70 hover:opacity-100 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                      <img src="assets/images/bord-stolar.jpg" alt="Bord och stolar" class="w-full h-10 object-cover">
+                    </button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-body text-title-lg text-light-on-surface">Vindsrum med snedtak</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Husets största privata rum med takfönster, extra förvaring i kattvind och högsta avskildhet längst upp.
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">roofing</span>
+                    <span>Takfönster &amp; snedtak</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant px-3 py-1 text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">bolt</span>
+                    <span>El &amp; värme ingår</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs flex items-center justify-between gap-gutter-md">
+              <button type="button" data-details-btn data-details-target="details-room-7" class="inline-flex items-center justify-center rounded-full bg-transparent text-light-on-surface px-gutter-md py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span>Fakta</span>
+              </button>
+              <button type="button" data-book-btn class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span>Gör förfrågan</span>
+              </button>
+            </footer>
+            <div id="details-room-7" hidden class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant bg-light-surface-container-low">
+              <dl class="grid grid-cols-2 gap-gutter-sm text-body-md">
+                <div><dt class="text-label-md text-light-on-surface-variant">Våningsplan</dt><dd class="text-light-on-surface">Vindsvåning</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Privat utrustning</dt><dd class="text-light-on-surface">Kök, badrum, WC</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Prissättning</dt><dd class="text-light-on-surface">Kan ändras</dd></div>
+                <div><dt class="text-label-md text-light-on-surface-variant">Boendeform</dt><dd class="text-light-on-surface">1 person per rum</dd></div>
+              </dl>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Shared Spaces Gallery Section -->
+      <section id="gallery" class="max-w-6xl mx-auto px-gutter-lg pb-section">
+        <div class="mb-gutter-lg flex flex-col gap-gutter-xs max-w-xl">
+          <h2 class="font-headline text-headline-lg text-light-on-surface">Gemensamma utrymmen</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Varje rum har eget kök, badrum och toalett. Dessa gemensamma utrymmen delas av alla boende på Norbyvägen 13B.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-body text-label-lg text-light-on-surface">Trädgård</h3>
+              <span class="font-body text-label-md text-light-on-surface-variant">Bokning via hyresvärd</span>
+            </header>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <img src="assets/images/tradgard.jpg" alt="Gemensam trädgård på Norbyvägen 13B" class="w-full h-44 object-cover rounded-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">Fri tillgång i vardagen; privata tillställningar bokas i samråd med hyresvärden.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-body text-label-lg text-light-on-surface">Tvättstuga</h3>
+              <span class="font-body text-label-md text-light-on-surface-variant">Gemensam</span>
+            </header>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <img src="assets/images/tvattstuga.jpg" alt="Gemensam skandinavisk tvättstuga med tvättmaskiner och torktumlare" class="w-full h-44 object-cover rounded-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">Tvättmaskiner och torktumlare som delas mellan de 7 rummen.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-body text-label-lg text-light-on-surface">Källsortering</h3>
+              <span class="font-body text-label-md text-light-on-surface-variant">Återvinning</span>
+            </header>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <img src="assets/images/kallsortering.jpg" alt="Sorterade kärl för återvinning och hushållsavfall på gården" class="w-full h-44 object-cover rounded-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">Sorterade kärl för matavfall, papper, plast, glas och metall.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-body text-label-lg text-light-on-surface">Cykelställ</h3>
+              <span class="font-body text-label-md text-light-on-surface-variant">Cykelparkering</span>
+            </header>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <img src="assets/images/cykelstall.jpg" alt="Cykelställ under tak utanför Norbyvägen 13B" class="w-full h-44 object-cover rounded-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">Dedikerad cykelparkering utomhus direkt vid entrén.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-body text-label-lg text-light-on-surface">Parkering</h3>
+              <span class="font-body text-label-md text-light-on-surface-variant">På tomten</span>
+            </header>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <img src="assets/images/parkering.jpg" alt="Uppfart med parkeringsplatser på Norbyvägen 13B" class="w-full h-44 object-cover rounded-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">Parkeringsplatser på uppfarten tillgängliga efter överenskommelse med ägaren.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-body text-label-lg text-light-on-surface">Tvätt- &amp; torkrum · Regler</h3>
+              <span class="font-body text-label-md text-light-on-surface-variant">3 pass/dag</span>
+            </header>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <dl class="grid grid-cols-3 gap-gutter-xs text-center rounded-md bg-light-surface-container-low border border-light-outline-variant p-2.5">
+                <div>
+                  <dt class="text-label-md text-light-on-surface-variant">Pass 1</dt>
+                  <dd class="text-body-md font-medium text-light-on-surface tabular-nums">08–12</dd>
+                </div>
+                <div>
+                  <dt class="text-label-md text-light-on-surface-variant">Pass 2</dt>
+                  <dd class="text-body-md font-medium text-light-on-surface tabular-nums">12–16</dd>
+                </div>
+                <div>
+                  <dt class="text-label-md text-light-on-surface-variant">Pass 3</dt>
+                  <dd class="text-body-md font-medium text-light-on-surface tabular-nums">16–20</dd>
+                </div>
+              </dl>
+              <ul class="flex flex-col gap-1.5 text-body-md text-light-on-surface-variant">
+                <li>· Tre tvättpass per dag i tvättstugan; max två pass får bokas samma dag.</li>
+                <li>· Torkrummet delas mellan boende – stäm av direkt med övriga hyresgäster.</li>
+                <li>· Rengör luddfilter, torka av maskin och bänkytor och lämna luckan på glänt.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Localities & Map Section -->
+      <section id="localities" class="max-w-6xl mx-auto px-gutter-lg pb-section">
+        <div class="mb-gutter-lg flex flex-col gap-gutter-xs max-w-xl">
+          <h2 class="font-headline text-headline-lg text-light-on-surface">Område &amp; karta</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Norbyvägen 13B ligger i ett lugnt bostadsområde i Uppsala med skogsstigar, universitetscampus och service inom några minuter.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-body text-label-lg text-light-on-surface">Stadsskogen</h3>
+              <p class="font-body text-label-md text-light-on-surface-variant">2 min promenad</p>
+            </header>
+            <div class="p-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Skogsstigar, löpspår och lugna grönområden precis bakom fastigheten.
+              </p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-body text-label-lg text-light-on-surface">Uppsala universitet</h3>
+              <p class="font-body text-label-md text-light-on-surface-variant">6 min cykel</p>
+            </header>
+            <div class="p-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Smidig cykelväg till Ekonomikum, Carolina Rediviva och centrala campusbyggnader.
+              </p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-body text-label-lg text-light-on-surface">Centralstationen</h3>
+              <p class="font-body text-label-md text-light-on-surface-variant">10 min cykel</p>
+            </header>
+            <div class="p-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Direkttåg till Stockholm och Arlanda samt täta stadsbussar i närheten.
+              </p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-body text-label-lg text-light-on-surface">Kåbo &amp; Luthagen</h3>
+              <p class="font-body text-label-md text-light-on-surface-variant">5 min promenad</p>
+            </header>
+            <div class="p-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Matbutiker, kvarterskaféer, apotek och vardagsservice runt hörnet.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Embedded Map Card -->
+        <article class="mt-gutter-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+          <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">map</span>
+              <h3 class="font-body text-label-lg text-light-on-surface">Karta · Norbyvägen 13B, 752 39 Uppsala</h3>
+            </div>
+            <a href="https://maps.google.com/?q=Norbyv%C3%A4gen+13B,+Uppsala" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-body text-label-md text-light-on-surface hover:underline">
+              <span>Öppna i Google Maps</span>
+              <span class="material-symbols-outlined text-[15px]" aria-hidden="true">open_in_new</span>
+            </a>
+          </header>
+          <a href="https://maps.google.com/?q=Norbyv%C3%A4gen+13B,+752+39+Uppsala" target="_blank" rel="noopener noreferrer" class="block group focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <img src="assets/images/karta.jpg" alt="Karta som visar läget för Norbyvägen 13B i Uppsala intill Stadsskogen" class="w-full h-72 object-cover">
+            <div class="px-gutter-lg py-3 border-t border-light-outline-variant bg-light-surface-container-low flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-md text-light-on-surface-variant">
+                Norbyvägen 13B, 752 39 Uppsala · Intill Stadsskogen · Kartdata © OpenStreetMap
+              </span>
+              <span class="inline-flex items-center gap-1 font-body text-label-md text-light-on-surface group-hover:underline">
+                <span>Visa vägbeskrivning</span>
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+        </article>
+      </section>
+
+      <!-- Terms & House Rules Section -->
+      <section id="terms" class="max-w-6xl mx-auto px-gutter-lg pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg text-light-on-surface">Villkor &amp; ordningsregler</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Tydliga svenska hyresvillkor och gemensamma trivselregler för alla 7 rum på Norbyvägen 13B.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8">
+            <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant divide-y divide-light-outline-variant overflow-hidden">
+              <details class="group" open>
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="font-body text-title-md text-light-on-surface">Hyra, deposition &amp; uppsägningstid</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-1">
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                    Månadshyra lämnas vid förfrågan och kan komma att ändras före avtalsskrivning. En återbetalningsbar deposition motsvarande 1 månadshyra återbetalas efter godkänd avflyttningsbesiktning. Hyran betalas i förskott den 28:e varje månad via Swish eller Bankgiro, med en standardmässig ömsesidig uppsägningstid på 3 kalendermånader.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="font-body text-title-md text-light-on-surface">Detta ingår &amp; internet (mobilt bredband)</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-1">
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                    Värme, varm- och kallvatten samt hushållsel ingår. Internet/Wi-Fi ordnas via mobilt bredband eller enligt överenskommelse med hyresvärden (fråga Christos vid visning). Varje rum har eget kök, badrum och toalett samt delad tillgång till trädgård, tvättstuga, källsortering, cykelställ och parkering. Hyresgästen tecknar egen svensk hemförsäkring.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="font-body text-title-md text-light-on-surface">Gemensam städning av delade utrymmen</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-1">
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                    Alla sju boende ansvarar gemensamt och ömsesidigt för att hålla delade ytor rena och trivsamma – inklusive entré, trappor, tvättstuga, sopstation, cykelställ och trädgård. Städa alltid undan direkt efter dig och följ det gemensamma rullande veckoschemat för städning.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="font-body text-title-md text-light-on-surface">Vinterunderhåll: snöskottning &amp; sandning</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-1">
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                    Under vinterhalvåret hjälps de boende åt med snöskottning och sandning av entrétrappa, gångvägar och uppfart/parkering så att det är säkert att gå och cykla. Snöskyffel och sandlåda finns tillgängliga på tomten.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="font-body text-title-md text-light-on-surface">Tvättstuga &amp; torkrum: pass och skötsel</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-1">
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                    Tvättstugan har tre pass per dag (08:00–12:00, 12:00–16:00 och 16:00–20:00) och högst två pass får bokas under en och samma dag. Torkrummet delas mellan de boende genom att man pratar och stämmer av med övriga hyresgäster. Rengör alltid luddfiltret, torka av tvättmedelsfack och maskiner, och lämna luckan på glänt efter avslutat pass.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="font-body text-title-md text-light-on-surface">Tysta timmar &amp; ingen musik efter kl. 22:00</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-1">
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                    För att huset ska vara lugnt och trivsamt för alla sju boende gäller tysta timmar varje dag kl. 22:00–07:00. Ingen musik, högtalare eller högljudda sammankomster är tillåtna efter kl. 22:00.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="font-body text-title-md text-light-on-surface">Sopor &amp; källsortering</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-1">
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                    Allt hushållsavfall ska sorteras i respektive kärl på gården (matavfall, papper, plast, glas och metall). Kartonger ska vikas ihop innan de slängs.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="font-body text-title-md text-light-on-surface">Tillgång till trädgård &amp; bokning med hyresvärd</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-1">
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                    Alla boende har tillgång till den gemensamma trädgården för lugn vistelse i vardagen. Privata sammankomster eller större sällskap i trädgården ska bokas i förväg i samråd med hyresvärden.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="font-body text-title-md text-light-on-surface">Inga husdjur &amp; rökfritt</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-1">
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                    Inga husdjur är tillåtna någonstans på fastigheten. Alla rum och gemensamma utrymmen inomhus är strikt rökfria.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Viewing Request Section -->
+      <section id="contact" class="max-w-6xl mx-auto px-gutter-lg pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-start">
+
+          <!-- Direct Contact Card -->
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-body text-label-lg text-light-on-surface">Om hyresvärden &amp; kontakt</h2>
+              <span class="font-body text-label-md text-light-on-surface-variant">Fastighetsägare</span>
+            </header>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <img src="assets/images/christos-karanikas.jpg" alt="Christos Karanikas, fastighetsägare på Norbyvägen 13B" class="w-16 h-16 rounded-lg object-cover border border-light-outline-variant shrink-0">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-body text-title-lg text-light-on-surface">Christos Karanikas</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Privat fastighetsägare som förvaltar Norbyvägen 13B direkt – utan mellanhänder eller förmedlingsavgifter. Hör av dig för aktuell tillgänglighet, hyresuppgift, parkering, trädgårdsbokning, mobilt bredband eller visning.
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+                <div class="flex items-center gap-gutter-sm text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">location_on</span>
+                  <span>Norbyvägen 13B, 752 39 Uppsala</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">call</span>
+                  <span class="tabular-nums">+46 18 410 24 00</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">mail</span>
+                  <span>christos@norbyvagen13b.se</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm text-body-md text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">schedule</span>
+                  <span>Visning enligt överenskommelse · mån–lör</span>
+                </div>
+              </div>
+              <div class="pt-gutter-xs border-t border-light-outline-variant">
+                <a href="om-hyresvarden.html" class="inline-flex items-center gap-1 font-body text-label-md text-light-on-surface hover:underline">
+                  <span>Läs mer om hyresvärden</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Request a Viewing Card -->
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-body text-label-lg text-light-on-surface">Boka visning</h2>
+              <span class="font-body text-label-md text-light-on-surface-variant">Svar inom 1 vardag</span>
+            </header>
+
+            <form id="viewing-form" class="p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-body text-label-md text-light-on-surface">Fullständigt namn</span>
+                  <input id="contact-name" type="text" required placeholder="Astrid Lindqvist" class="w-full rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                </label>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-body text-label-md text-light-on-surface">E-postadress</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3.5 pointer-events-none">mail</span>
+                    <input id="contact-email" type="email" required placeholder="astrid@example.se" inputmode="email" class="w-full rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant pl-10 pr-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                  </div>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-light-on-surface">Önskat rum</span>
+                <select id="contact-apartment" class="w-full rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                  <option value="Valfritt ledigt rum">Valfritt ledigt rum (Norbyvägen 13B)</option>
+                  <option value="Rum 1 · Bottenvåning (16 m²)">Rum 1 · Bottenvåning (16 m²)</option>
+                  <option value="Rum 2 · Bottenvåning (14 m²)">Rum 2 · Bottenvåning (14 m²)</option>
+                  <option value="Rum 3 · Bottenvåning (15 m²)">Rum 3 · Bottenvåning (15 m²)</option>
+                  <option value="Rum 4 · Källare (15 m²)">Rum 4 · Källare med fönster (15 m²)</option>
+                  <option value="Rum 5 · Källare (14 m²)">Rum 5 · Källare med fönster (14 m²)</option>
+                  <option value="Rum 6 · Garage (18 m²)">Rum 6 · Garage · Stenkänsla (18 m²)</option>
+                  <option value="Rum 7 · Vindsrum (21 m²)">Rum 7 · Vindsrum (21 m²)</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-light-on-surface">Inflyttningsdatum &amp; kort presentation</span>
+                <textarea id="contact-message" rows="3" placeholder="Önskad visningsdag, inflyttningsdatum och en kort presentation av dig själv..." class="w-full rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"></textarea>
+              </label>
+
+              <div id="form-confirmation" hidden class="rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-3 flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface" aria-hidden="true">check_circle</span>
+                <p class="font-body text-body-md text-light-on-surface">
+                  Ditt e-postprogram öppnas med förfrågan ifylld – tryck på skicka där. Öppnas inget? Mejla christos@norbyvagen13b.se direkt.
+                </p>
+              </div>
+
+              <div class="pt-gutter-xs flex items-center justify-between gap-gutter-md">
+                <button type="reset" class="inline-flex items-center justify-center rounded-full bg-transparent text-light-on-surface px-gutter-md py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span>Rensa</span>
+                </button>
+                <button type="submit" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                  <span>Skicka förfrågan</span>
+                </button>
+              </div>
+            </form>
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">home</span>
+          <span class="font-headline text-label-lg text-light-on-surface">Norbyvägen 13B</span>
+          <span class="font-body text-body-md text-light-on-surface-variant">· 752 39 Uppsala</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#apartments" class="font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface">Rum</a>
+          <a href="drift-internet.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface">Drift &amp; internet</a>
+          <a href="regler.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface">Regler &amp; utrymmen</a>
+          <a href="tvattstuga.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface">Tvättstuga</a>
+          <a href="om-hyresvarden.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface">Om hyresvärden</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

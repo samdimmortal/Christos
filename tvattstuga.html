@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="sv" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tvättstuga &amp; torkrum — Schema &amp; regler — Norbyvägen 13B</title>
+  <meta name="description" content="Schema och regler för tvättstugan och torkrummet på Norbyvägen 13B i Uppsala.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="inline-flex items-center gap-gutter-sm text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          <span class="font-headline text-title-lg text-light-on-surface">Norbyvägen 13B</span>
+        </a>
+
+        <nav aria-label="Huvudnavigering" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Rum (7)</a>
+          <a href="drift-internet.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Drift &amp; internet</a>
+          <a href="regler.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Regler &amp; utrymmen</a>
+          <a href="tvattstuga.html" aria-current="page" class="font-body text-label-lg text-light-on-surface font-semibold">Tvättstuga</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="index.html#contact" class="hidden sm:inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-body transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span>Intresseanmälan</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Öppna navigeringsmeny" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md">
+        <nav class="flex flex-col gap-gutter-sm">
+          <a href="index.html" class="py-1.5 text-label-lg text-light-on-surface-variant">Rum (7)</a>
+          <a href="drift-internet.html" class="py-1.5 text-label-lg text-light-on-surface-variant">Drift &amp; internet</a>
+          <a href="regler.html" class="py-1.5 text-label-lg text-light-on-surface-variant">Regler &amp; utrymmen</a>
+          <a href="tvattstuga.html" class="py-1.5 text-label-lg text-light-on-surface font-semibold">Tvättstuga</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Page Header -->
+      <section class="max-w-6xl mx-auto px-gutter-lg pt-section pb-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-md">
+          <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            Tvättstuga &amp; torkrum
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            Tydliga tider och skötselregler för den gemensamma tvättstugan och torkrummet på Norbyvägen 13B.
+          </p>
+        </div>
+      </section>
+
+      <!-- Daily Slots & Photo Overview -->
+      <section class="max-w-6xl mx-auto px-gutter-lg pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+          <!-- Photo & Summary Card -->
+          <article class="lg:col-span-5 h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-body text-label-lg text-light-on-surface">Gemensam tvättstuga</h2>
+              <span class="font-body text-label-md text-light-on-surface-variant">7 rum delar</span>
+            </header>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <img src="assets/images/tvattstuga.jpg" alt="Gemensam skandinavisk tvättstuga med tvättmaskiner och torktumlare" class="w-full h-56 object-cover rounded-md">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Tvättstugan har tre pass per dag. För att alla sju boende ska få tillgång får högst två pass bokas under samma dag.
+              </p>
+            </div>
+          </article>
+
+          <!-- Daily Schedule Card -->
+          <article class="lg:col-span-7 h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-lg py-3 border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">schedule</span>
+                <h2 class="font-body text-label-lg text-light-on-surface">Dagligt tvättschema</h2>
+              </div>
+              <span class="font-body text-label-md text-light-on-surface-variant">Max 2 pass / dag</span>
+            </header>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+                <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+                  <span class="font-body text-label-md text-light-on-surface-variant">Pass 1 · Förmiddag</span>
+                  <span class="font-headline text-title-lg text-light-on-surface tabular-nums">08:00–12:00</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant">Morgontvätt</span>
+                </div>
+                <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+                  <span class="font-body text-label-md text-light-on-surface-variant">Pass 2 · Eftermiddag</span>
+                  <span class="font-headline text-title-lg text-light-on-surface tabular-nums">12:00–16:00</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant">Dagtid</span>
+                </div>
+                <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+                  <span class="font-body text-label-md text-light-on-surface-variant">Pass 3 · Kväll</span>
+                  <span class="font-headline text-title-lg text-light-on-surface tabular-nums">16:00–20:00</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant">Avslutas kl. 20:00</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-light-on-surface mt-0.5" aria-hidden="true">dry_cleaning</span>
+                  <div class="flex flex-col gap-0.5">
+                    <h3 class="font-body text-title-md text-light-on-surface">Torkrum · Samordning med grannar</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                      Torkrummet delas mellan de boende genom att man pratar och stämmer av direkt med övriga hyresgäster. Ta ned torr tvätt så snart som möjligt så nästa person får plats.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Cleaning & Care Guidelines -->
+      <section class="max-w-6xl mx-auto px-gutter-lg pb-section">
+        <div class="mb-gutter-lg flex flex-col gap-gutter-xs max-w-xl">
+          <h2 class="font-headline text-headline-lg text-light-on-surface">Skötsel- &amp; städregler</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Följ dessa enkla steg efter varje avslutat tvättpass.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">filter_alt</span>
+              <h3 class="font-body text-label-lg text-light-on-surface">Rengör luddfilter</h3>
+            </header>
+            <div class="p-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">Töm och rengör luddfiltret i torktumlaren efter varje användning.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">cleaning_services</span>
+              <h3 class="font-body text-label-lg text-light-on-surface">Torka av ytor</h3>
+            </header>
+            <div class="p-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">Torka av tvättmedelsfack, maskinlucka och bänkytor efter avslutat pass.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">air</span>
+              <h3 class="font-body text-label-lg text-light-on-surface">Lämna luckan på glänt</h3>
+            </header>
+            <div class="p-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">Lämna tvättmaskinens lucka lätt öppen så att trumman torkar och håller sig fräsch.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <header class="bg-light-surface-container-low px-gutter-md py-3 border-b border-light-outline-variant flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">bedtime</span>
+              <h3 class="font-body text-label-lg text-light-on-surface">Senast kl. 20:00</h3>
+            </header>
+            <div class="p-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant">Alla maskiner ska vara avstängda senast kl. 20:00 med hänsyn till kvällsro.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">home</span>
+          <span class="font-headline text-label-lg text-light-on-surface">Norbyvägen 13B</span>
+          <span class="font-body text-body-md text-light-on-surface-variant">· 752 39 Uppsala</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface">Rum (7)</a>
+          <a href="drift-internet.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface">Drift &amp; internet</a>
+          <a href="regler.html" class="font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface">Regler &amp; utrymmen</a>
+          <a href="tvattstuga.html" class="font-body text-label-md text-light-on-surface font-semibold">Tvättstuga</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
